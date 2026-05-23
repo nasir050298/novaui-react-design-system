@@ -5,6 +5,7 @@ NovaUI is a modern React + TypeScript design system and component documentation 
 ## Features
 
 ### Documentation Platform
+
 - Homepage
 - Docs layout with sidebar
 - Component documentation pages
@@ -16,6 +17,7 @@ NovaUI is a modern React + TypeScript design system and component documentation 
 - Global command palette search with Ctrl + K
 
 ### Design System
+
 - Design tokens
 - Color tokens
 - Typography examples
@@ -24,6 +26,7 @@ NovaUI is a modern React + TypeScript design system and component documentation 
 - Theme-ready architecture
 
 ### Components
+
 - Button with CVA variants
 - Input
 - Select
@@ -55,6 +58,7 @@ NovaUI is a modern React + TypeScript design system and component documentation 
 - React Hook Form + Zod form example
 
 ### Templates
+
 - SaaS Dashboard Template
 - Authentication Template
 - Pricing Page Template
@@ -117,6 +121,44 @@ screenshots/dark-mode.png
 screenshots/mobile-view.png
 ```
 
+## Screenshots
+
+### Homepage - Light
+
+![Homepage](screenshots/homepage.png)
+
+### Homepage - Dark
+
+![Homepage -= Dark](screenshots/dark-mode.png)
+
+### Button - Docs
+
+![button-docs](screenshots/button-docs.png)
+
+### Forms
+
+![Forms](screenshots/forms.png)
+
+### Table
+
+![Table](screenshots/table.png)
+
+### Charts
+
+![Charts](screenshots/charts.png)
+
+### Templates
+
+![Templates](screenshots/templates.png)
+
+### Mobile View
+
+![Mobile View](screenshots/mobile-view.png)
+
+### Tab View
+
+![Tab View](screenshots/tab-view.png)
+
 ## Future Improvements
 
 - Storybook integration
@@ -133,7 +175,7 @@ screenshots/mobile-view.png
 ## Author
 
 **Nasir Uddin Khan**  
-Frontend Developer | React, TypeScript & Full-Stack Web Application Enthusiast  
+Frontend Developer | React, TypeScript & Full-Stack Web Application Enthusiast
 
 Designed and developed as a professional portfolio project to demonstrate reusable component architecture, design system thinking, documentation UI, form validation, data visualization, table systems, theme support, and accessible frontend patterns.
 
