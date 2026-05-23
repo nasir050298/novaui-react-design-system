@@ -1,0 +1,1 @@
+export default {darkMode:'class',content:['./index.html','./src/**/*.{ts,tsx}'],theme:{extend:{colors:{nova:{bg:'#F8FAFC',ink:'#0B1020',panel:'#111827',primary:'#7C3AED',blue:'#2563EB',cyan:'#06B6D4',emerald:'#10B981',rose:'#F43F5E',amber:'#F59E0B',border:'#E2E8F0'}},boxShadow:{nova:'0 24px 80px rgba(15,23,42,.12)',glow:'0 0 60px rgba(124,58,237,.20)'}}},plugins:[]};
